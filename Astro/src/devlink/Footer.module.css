@@ -13,26 +13,26 @@
 .section.hero {
   padding-top: 64px;
   padding-bottom: 64px;
-  background-image: url("https://cdn.prod.website-files.com/68d432b9c403fe894c6c9487/68d432bac403fe894c6c9ed4_Localization%20Demo.svg");
+  background-image: url("https://cdn.prod.website-files.com/6916e1173ee15b3db82118bf/6916e1183ee15b3db821193d_Localization%20Demo.svg");
   background-position: 0% 100%;
   background-size: cover;
 }
 
 .section.hero:lang(is) {
-  background-image: url("https://cdn.prod.website-files.com/68d432b9c403fe894c6c9487/68d432bac403fe894c6c9ed4_Localization%20Demo.svg");
+  background-image: url("https://cdn.prod.website-files.com/6916e1173ee15b3db82118bf/6916e1183ee15b3db821193d_Localization%20Demo.svg");
   background-position: 0% 100%;
   background-size: cover;
 }
 
 .section.metrics {
-  background-image: none;
+  background-image: radial-gradient(circle farthest-corner at 0% 50%, hsla(0, 0.00%, 6.00%, 1.00), hsla(0, 0.00%, 0.00%, 0.00) 21%), radial-gradient(circle farthest-corner at 90% 50%, hsla(0, 0.00%, 5.33%, 1.00), hsla(0, 0.00%, 0.00%, 0.00) 18%);
 }
 
 .section.cta {
   overflow: hidden;
   padding-bottom: 0px;
 
-  background-image: url("https://cdn.prod.website-files.com/68d432b9c403fe894c6c9487/68d432bac403fe894c6c9ed1_Background-CTA2.svg");
+  background-image: url("https://cdn.prod.website-files.com/6916e1173ee15b3db82118bf/6916e1183ee15b3db821193b_Background-CTA2.svg");
   background-position: 50% 100%;
   background-size: cover;
   background-repeat: no-repeat;
@@ -174,7 +174,7 @@
 
 .button {
   display: flex;
-  padding: 1rem 2rem;
+  padding: 10px 18px;
   justify-content: center;
   align-items: center;
   grid-column-gap: 0.5rem;
@@ -186,7 +186,7 @@
   transition: all 300ms cubic-bezier(.165, .84, .44, 1);
 
   color: hsla(219.99999999999997, 0.00%, 0.00%, 1.00);
-  font-size: 1rem;
+  font-size: 16px;
   line-height: 1.5;
   font-weight: 600;
   text-align: center;
@@ -222,15 +222,7 @@
   }
 }
 
-@media screen and (max-width: 479px) {
-  .button {
-    padding-right: 1rem;
-    padding-left: 1rem;
-  }
-}
-
 .button.nav {
-  padding: 0.5rem 1.5rem;
   font-weight: 500;
 }
 

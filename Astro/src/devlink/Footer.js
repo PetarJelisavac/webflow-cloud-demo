@@ -32,8 +32,8 @@ export function Footer({ as: _Component = _Builtin.Section }) {
                 loading="lazy"
                 width="auto"
                 height="auto"
-                alt="AstralFund logo"
-                src="https://cdn.prod.website-files.com/68d432b9c403fe894c6c9487/68d432bac403fe894c6c9eca_AstralFund%20Logo.svg"
+                alt=""
+                src="https://cdn.prod.website-files.com/6916e1173ee15b3db82118bf/6916e1183ee15b3db821192f_AstralFund%20Logo.svg"
               />
             </_Builtin.NavbarBrand>
             <_Builtin.Block
@@ -324,7 +324,7 @@ export function Footer({ as: _Component = _Builtin.Section }) {
             className={_utils.cx(_styles, "text-small", "text-color-light")}
             tag="div"
           >
-            {"© 2023 AstralFundFinancial. All rights reserved."}
+            {"© 2025 AstralFundFinancial. All rights reserved."}
           </_Builtin.Block>
           <_Builtin.Grid
             className={_utils.cx(_styles, "footer-legal-list")}

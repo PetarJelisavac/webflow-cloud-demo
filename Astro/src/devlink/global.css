@@ -4,7 +4,7 @@
 
 @font-face {
   font-family: 'Satoshi';
-  src: url('https://cdn.prod.website-files.com/68d432b9c403fe894c6c9487/68d432bac403fe894c6c9ec2_Satoshi-Medium.woff2') format('woff2');
+  src: url('https://cdn.prod.website-files.com/6916e1173ee15b3db82118bf/6916e1183ee15b3db821192c_Satoshi-Medium.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -2172,30 +2172,12 @@ textarea.w-select {
   --gray300-1490ec53: hsla(0, 0.00%, 70.00%, 1.00);
   --gray500-c8810603: hsla(0, 0.00%, 45.88%, 1.00);
   --borderRadius-c0417f39: hsla(0, 0.00%, 13.33%, 1.00);
-  --untitledUiGray600-10a0cd12: #475467;
-  --untitledUiWhite-e3beb9c1: hsla(0, 0.00%, 100.00%, 1.00);
-  --untitledUiGray900-f63dbb51: #101828;
-  --untitledUiGray500-68f29e84: #667085;
-  --untitledUiPrimary600-c514c1b4: #7f56d9;
-  --untitledUiGray200-bad2ea62: hsla(219.99999999999983, 16.67%, 92.94%, 1.00);
-  --untitledUiGray50-8a511359: hsla(210, 20.00%, 98.04%, 1.00);
-  --untitledUiPrimary700-da4f7fa3: #6941c6;
-  --untitledUiPrimary800-ddf4f85f: #53389e;
   --primary: #996aff;
   --yellow-green-700: #7aa35a;
   --white: #ececec;
   --gray-300: #b3b3b3;
   --gray-500: #757575;
   --border-radius: #222;
-  --untitled-ui--gray600: #475467;
-  --untitled-ui--primary800: #53389e;
-  --untitled-ui--gray900: #101828;
-  --untitled-ui--gray500: #667085;
-  --untitled-ui--primary600: #7f56d9;
-  --untitled-ui--white: white;
-  --untitled-ui--primary700: #6941c6;
-  --untitled-ui--gray50-2: #f9fafb;
-  --untitled-ui--gray200: #eaecf0;
 }
 
 body {
@@ -2214,11 +2196,10 @@ h1 {
 
   font-family: Satoshi;
   color: hsla(93.57798165137613, 0.00%, 100.00%, 1.00);
-  font-size: 3.8rem;
+  font-size: 6.6rem;
   line-height: 1;
   font-weight: 500;
   letter-spacing: -0.01em;
-  text-transform: uppercase;
 }
 
 h2 {
